@@ -2,6 +2,8 @@
 
 [WhatsApp-Gruppe](https://chat.whatsapp.com/JOyW4sKP3lB6KF4oyUPeDH)
 
+[Evaluation](https://docs.google.com/forms/d/e/1FAIpQLScLdDcfLoek8Tju83dyzcnhBg2Lq_8NgAq-cHHk0ey4-khw_g/viewform?usp=publish-editor)
+
 Voraussichtlicher Ablaufplan (kann sich ändern):\
 07.10.26: Einführung + Gleichungssysteme\
 14.10.26: Grundrechenregeln + Gleichungssysteme\
